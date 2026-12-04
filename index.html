@@ -110,13 +110,10 @@
       <h2>Final scientific report — Four Hospitals</h2>
       <p class="sub">The study statistics are complete. Students must add only their scientific conclusion and supporting graph.</p>
 
-      <div class="report-placeholder">
-        <!-- STUDENTS: Replace the paragraphs below with your own scientific conclusion. -->
-        <h3>Final conclusion — STUDENT WORK</h3>
-        <p><strong>Research team note:</strong> Identify the most important result that changes how the initial study findings should be interpreted. Explain what you first observed, what the additional comparison revealed, and why your conclusion changed.</p>
-        <p>Write your own short, evidence-based conclusion here, using the results of the four-hospital NOVIRA-26 study. State one important limitation of the findings.</p>
-        <p><strong>Replace this entire message with your final report before publication.</strong></p>
-      </div>
+     L’étude NOVIRA-26 porte sur 2 400 patients pris en charge dans quatre établissements hospitaliers. Les résultats montrent que les taux d’hospitalisation sont relativement proches d’un hôpital à l’autre.
+La comparaison globale des deux traitements montre que le taux d’hospitalisation est deux fois plus élevé chez les patients ayant reçu AVX-7 (30,9 %) que chez ceux ayant reçu le traitement standard (15,7 %). Cependant, les groupes présentent une différence importante dans leur composition : 47,3 % des patients du groupe AVX-7 sont à risque élevé, contre seulement 3,1 % dans le groupe standard.
+Lorsque les patients sont comparés selon leur niveau de risque initial, on observe une tendance différente de celle constatée dans la comparaison globale. En effet, dans les trois catégories de risque, le taux d’hospitalisation est plus faible chez les patients ayant reçu AVX-7 que chez ceux ayant reçu le traitement standard. Cette différence est observée chez les patients à faible risque (2,6 % contre 9,1 %), à risque modéré (16,5 % contre 29,1 %) et à risque élevé (51,3 % contre 68,6 %).
+Ces résultats montrent qu'il existe une différence entre la comparaison générale et la comparaison entre des patients ayant le même niveau de risque. Cela illustre le paradoxe de Simpson, qui s'explique par une répartition différente des patients selon leur risque de départ. Enfin, comme ces données sont fictives et basées sur l'observation, elles ne permettent pas de prouver que le traitement AVX-7 est efficace ou dangereux.
 
       <figure class="final-graph">
         <!-- STUDENTS: Replace the graph-placeholder div with a figure representing your key finding.
@@ -124,10 +121,67 @@
              Insert your graph directly in this HTML file (for example, with an inline SVG chart),
              so that all project content remains in the four provided files.
              Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
-        </div>
+        
+<svg viewBox="0 0 880 420" width="100%" role="img" aria-label="Comparaison des taux d'hospitalisation entre AVX-7 et traitement standard selon le risque initial">
+  <text x="440" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#15324b">
+    Taux d'hospitalisation selon le risque initial
+  </text>
+
+  <!-- Axes et lignes horizontales -->
+  <g stroke="#dbe5e9" stroke-width="1">
+    <line x1="110" y1="320" x2="800" y2="320"/>
+    <line x1="110" y1="257.5" x2="800" y2="257.5"/>
+    <line x1="110" y1="195" x2="800" y2="195"/>
+    <line x1="110" y1="132.5" x2="800" y2="132.5"/>
+    <line x1="110" y1="70" x2="800" y2="70"/>
+  </g>
+
+  <g font-size="13" fill="#617382" text-anchor="end">
+    <text x="98" y="325">0</text>
+    <text x="98" y="262">20</text>
+    <text x="98" y="200">40</text>
+    <text x="98" y="137">60</text>
+    <text x="98" y="75">80</text>
+  </g>
+
+  <!-- Barres AVX-7 -->
+  <g fill="#e88b8b">
+    <rect x="165" y="311.9" width="45" height="8.1" rx="3"/>
+    <rect x="385" y="268.4" width="45" height="51.6" rx="3"/>
+    <rect x="605" y="159.7" width="45" height="160.3" rx="3"/>
+  </g>
+
+  <!-- Barres traitement standard -->
+  <g fill="#8baddb">
+    <rect x="215" y="291.6" width="45" height="28.4" rx="3"/>
+    <rect x="435" y="229.1" width="45" height="90.9" rx="3"/>
+    <rect x="655" y="105.6" width="45" height="214.4" rx="3"/>
+  </g>
+
+  <!-- Valeurs -->
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#253b4d">
+    <text x="187" y="303">2,6 %</text>
+    <text x="237" y="283">9,1 %</text>
+    <text x="407" y="260">16,5 %</text>
+    <text x="457" y="221">29,1 %</text>
+    <text x="627" y="151">51,3 %</text>
+    <text x="677" y="97">68,6 %</text>
+  </g>
+
+  <!-- Catégories -->
+  <g font-size="15" text-anchor="middle" fill="#15324b">
+    <text x="212" y="350">Risque faible</text>
+    <text x="432" y="350">Risque modéré</text>
+    <text x="652" y="350">Risque élevé</text>
+  </g>
+
+  <!-- Légende -->
+  <rect x="280" y="380" width="17" height="17" fill="#e88b8b" rx="2"/>
+  <text x="305" y="394" font-size="14" fill="#253b4d">AVX-7</text>
+  <rect x="430" y="380" width="17" height="17" fill="#8baddb" rx="2"/>
+  <text x="455" y="394" font-size="14" fill="#253b4d">Traitement standard</text>
+</svg>
+
         <figcaption>Key study finding · Students will add their graph here</figcaption>
       </figure>
     </section>
